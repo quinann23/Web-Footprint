@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Me — Quin Ann Salomeo</title>
+  <!-- Internal CSS (simple + green theme) -->
+  <style>
+    :root{
+      --bg: #e8f5e9;          /* light green background */
+      --text: #1b4332;        /* deep green text */
+      --accent: #2bbe32;      /* green accent */
+      --card: #ffffff;        /* white card */
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: "Segoe UI", Roboto, system-ui, -apple-system, Arial, sans-serif;
+      background: var(--bg); color: var(--text);
+      line-height:1.6; padding: 24px; display:grid; place-items:start; min-height:100dvh;
+    }
+    .page{ width:min(900px, 96%); margin: 0 auto; }
+    header{ text-align:center; margin-bottom:24px; }
+    h1{ margin:0 0 8px; font-size:clamp(28px, 4vw, 40px); }
+    .tag{ display:inline-block; padding:6px 10px; border-radius:999px; background:#c8e6c9; color:#1b5e20; font-size:12px; }.card{ background:var(--card); border:1px solid #c8e6c9; border-radius:16px; padding:18px; box-shadow:0 8px 28px rgba(0,0,0,.06); }
+.grid{ display:grid; gap:16px; grid-template-columns: 180px 1fr; align-items:center; }
+@media (max-width:720px){ .grid{ grid-template-columns:1fr; text-align:center; } }
+
+.avatar{ width:160px; height:160px; border-radius:50%; object-fit:cover; border:4px solid #a5d6a7; }
+.fallback{ width:160px; height:160px; border-radius:50%; display:grid; place-content:center; background:#a5d6a7; color:#0b2e13; font-weight:700; }
+
+ul{ padding-left:18px; margin:6px 0; }
+a{ color:var(--accent); text-decoration:none; font-weight:600; }
+a:hover{ text-decoration:underline; }
+
+footer{ margin-top:22px; font-size:14px; opacity:.8; text-align:center; }
+
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>My First Web Footprint</h1>
+      <div class="tag">About Me — Quin Ann Salomeo</div>
+    </header>
+
+<nav>
+    <a href="#about">About Me</a>
+    <a href="#skills">Skills</a>
+    <a href="#motto">Motto</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+    </header><section class="card grid" aria-labelledby="intro-title">
+  <div>
+    <!-- Use your own photo by replacing avatar.jpg; inline style example below (border color) -->
+    <img class="avatar" src="ann.jpeg" alt="Photo of Quin Ann Salomeo" onerror="this.outerHTML='<div class=\'fallback\' aria-label=\'Avatar placeholder\'>QA</div>'" style="border-color:#2e7d32;" />
+  </div>
+  <div>
+    <h2 id="intro-title" style="margin:0 0 6px;">Hello! I’m <span style="font-family: Georgia, serif;">Quin Ann Salomeo</span>.</h2>
+    <p style="margin:0 0 10px;">I’m a <strong>Bachelor of Science in Information Systems</strong> student, currently in my <strong>2nd year</strong>. I enjoy <strong>reading Wattpad</strong> and <strong>dancing</strong>. Over the years, I've gained valuable experience from what I learned in my strand highschool year even though it was far from the course I took this year. In my spare time, I enjoy reading wattpad. </p> I'm excited to continue growing both personally and professionally and I'm looking forward to connecting with like-minded individuals!
+    <p style="margin:0 0 8px;">Core skills I’m growing:</p>
+    
+    <p>Visit one of my favorite places on the web: <a href="https://www.wattpad.com/" target="_blank" rel="noopener">Wattpad</a>.</p>
+  </div>
+</section>
+
+
+  </style>
+</head>
+<body>
+<section id="skills">
+    <header><section class="card grid">
+</div>
+    <h2>Skills</h2>
+    <ul>
+        <li>Skill 1</li>  <b>Leadership: The ability to guide, inspire, and support others toward achieving a common goal. It's about setting an example, building trust, and helping a team work effectively together.</b>
+        <li>Skill 2</li>  <b>Problem-Solving: The skill of understanding a challenge, breaking it into smaller parts, and finding practical ways to overcome it. It involves thinking creatively and logically to come up with the best solution.</b>
+        <li>Skill 3</li>  <b>Adaptability: The quality of adjusting easily to new situations or changes. It’s about staying flexible and open-minded when things don’t go as planned, and finding ways to thrive in different environments.</b>
+    </ul>
+  </div>
+</section>
+
+</div>
+<div class="section" id="motto">
+    <h2>Motto in Life</h2>
+    <p>"The Best Way To Predict your Future is to Create it."</p>
+</div>
+<div class="section" id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:your.email@example.com">quinannsalomeo17@gmail.com</a></p>
+    <p>Phone: +9542493636</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/yourprofile" target="_blank">LinkedIn Profile</a></p>
+</div>
+</div>
+
+<footer>
+  © <span id="year"></span> Quin Ann Salomeo — Made with basic HTML & CSS.
+</footer>
+
+  </main>  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script></body>
+</html>
